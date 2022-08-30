@@ -30,24 +30,24 @@
   * While on the trail detail page, I may click a write review button to add my review:
     * I may add a review and a rating for the trail and submit it by clicking a post button.
 ## Viewing Reviews
-* As a logged in user, I can view all reviews and ratings on a specific trail.
+* As a logged-in user, I can view all reviews and ratings on a specific trail.
 ## Editing Reviews
-* As a logged in user, I can click "Edit" to make permanent changes to the reviews and ratings I have made.
+* As a logged-in user, I can click "Edit" to make permanent changes to the reviews and ratings I have made.
 ## Deleting Reviews
-* As a logged in user, I can permanently delete the reviews and ratings I have made by clicking "Delete" button.
+* As a logged-in user, I can permanently delete the reviews and ratings I have made by clicking "Delete" button.
 
 
-# Trails
-## Viewing Trails info
-* As a logged in user, I can view all basic info of a specified trail.
-## map overview
-* As a logged-in user, I can explore an overview route map for a specified trail.
-## Add a completed badge 
-* As a logged-in user, once I completed the trail, I will add my profile to the completed list on the trail detail page
-## Delete a completed badge 
-* As a logged-in user, even if I completed the trail, I don't want to share my badge, I can delete my name on the completed list by clicking the "Delete" button next to my name.
+# Activities
+## Viewing the activity list of a specified trail
+* As a logged-in user, I can explore a list of trails within the park
+## Add owner activities
+* As a logged-in user, I can add my own activity map for a specified trail.
+## edit the existing activity
+* As a logged-in user, I am able to edit/update my own existing activity for a specified trail
+## Delete my own activity 
+* As a logged-in user, if I don't want to share my activity with other hikers, I can delete my existing activity on a specified trail.
 
-# Parks
+# Parks/Trails
 ## Viewing Trails info
 * As a logged-in user, I can view all basic info of a specified park.
 ## Location map overview
