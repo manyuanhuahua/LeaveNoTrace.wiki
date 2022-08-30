@@ -14,13 +14,13 @@ LeaveNoTrace, an outdoor activity app, is a website for users to discover nature
 * Logged-in users can edit and delete their reviews.
 * Logged-in users can view all reviews of a specified trail.
 
-## 4. Trails
-* Logged-in users can view all basic info for a specified trail.
-* Logged-in users can add their badge to a specified trail.
-* Logged-in users can delete their badge on a specified trail.
-* Logged-in users can view a basic route for a specified trail.
+## 4. Activities
+* Logged-in users can view a list of activity posts for a specified trail.
+* Logged-in users can add their activities to a specified trail.
+* Logged-in users can delete their activities on a specified trail.
+* Logged-in users can edit their activities on a specified trail.
 
-## 5. Parks
+## 5. Parks/Trails
 * All users can explore the overview of a park list.
 * Logged-in users can view the detailed info of a specified park.
 * Logged-in users can view a list of trails for a specified park.
