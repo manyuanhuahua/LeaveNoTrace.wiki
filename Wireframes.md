@@ -21,6 +21,13 @@
 ## Activity form:
 ![image](https://user-images.githubusercontent.com/101086307/187535842-6494f4c0-830c-4fef-ab0f-74af6a48af81.png)
 
+## Activity list:
+![image](https://user-images.githubusercontent.com/101086307/187536413-da971d63-706a-4d24-b883-664b27c5d082.png)
+
+
 ## Review form:
 ![image](https://user-images.githubusercontent.com/101086307/187536062-581c5bfc-7c5a-4f4f-94cb-08ec69e06e65.png)
+
+## Review list:
+![image](https://user-images.githubusercontent.com/101086307/187536255-ddbf7714-7c04-4515-84d5-596e9cb14c15.png)
 
