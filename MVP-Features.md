@@ -37,5 +37,5 @@ LeaveNoTrace, an outdoor activity app, is a website for users to discover nature
 * Link to Wiki docs
 
 ## 8. Bonus Features
-* Logged-in users can add custom routes as activities to a specified trail
-* Logged-in users can make a list for trails exploring plan
+* Logged-in users can upload photos for a specified trail
+* Logged-in users can make a list of future trail plans
